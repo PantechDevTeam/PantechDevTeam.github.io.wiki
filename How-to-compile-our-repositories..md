@@ -16,3 +16,11 @@
 **Note: Adding j# to the command specifies how many threads to use.**
 * Faster connections may use more threads to sync, and less if errors occur.
 * A good way to measure threads for your CPU is Cores+1 for AMD and cores+hyperthreading cores+1 for Intel.
+
+
+##SlimRoms variants:
+
+###Slimkat 4.4
+````
+TODO
+````
