@@ -6,7 +6,7 @@
 
 
 1. repo init -u git://github.com/CyanogenMod/android.git -b cm-11.0
-2. Place [PDT_CM_presto.xml](https://gist.github.com/marduk191/abcb9c6e258f0c6e5aec) in the .repo/local_manifests folder
+2. Place [PDT_CM_presto.xml](https://gist.githubusercontent.com/marduk191/abcb9c6e258f0c6e5aec/raw/cb78be03d140262bc6da1ca94361cb6df9e221b2/PDT_CM_presto.xml) in the .repo/local_manifests folder
 3. repo sync -j4
 4. ./vendor/cm/get-prebuilts
 5. . build/envsetup.sh
