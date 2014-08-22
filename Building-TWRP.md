@@ -1,5 +1,5 @@
 # Additions to boardconfig.mk in order to build TWRP properly.
-## Cyanogenmod variants:
+
 ### CM 10 and Slimbean 3.1.0
 ````
 #twrp
