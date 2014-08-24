@@ -12,6 +12,14 @@ TW_INTERNAL_STORAGE_MOUNT_POINT := "Internal"
 TW_EXTERNAL_STORAGE_PATH := "/external_sd"
 TW_EXTERNAL_STORAGE_MOUNT_POINT := "External"
 ````
+Then
+````
+. build/envsetup.sh
+lunch full_presto-userdebug 
+make installclean
+make recoveryimage
+````
+
 ###CM 11
 ````
 TODO
