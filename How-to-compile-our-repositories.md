@@ -1,9 +1,11 @@
 # Steps to successfully compile our repositories.
+
+Before starting, please create a working directory somewhere inside of your home directory.
+Make sure you are in your working directory before going ahead.
+
 ## Cyanogenmod variants:
 
 ### CM11
-
-
 
 1. repo init -u git://github.com/CyanogenMod/android.git -b cm-11.0
 2. Place [PDT_CM_presto.xml](https://github.com/PantechDevTeam/PantechDevTeam.github.io/blob/master/PDT_CM_presto.xml) in the .repo/local_manifests folder
