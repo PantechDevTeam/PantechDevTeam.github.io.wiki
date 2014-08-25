@@ -51,6 +51,17 @@ sudo ln -s /usr/lib32/mesa/libGL.so.1 /usr/lib32/mesa/libGL.so
 sudo apt-get install libx11-dev:i386
 ````
 
+##Setting up the repo binary
+````
+mkdir ~/bin
+curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
+chmod a+x ~/bin/repo
+````
+Then add the following to your ~/.bashrc file
+````
+export PATH=~/bin:$PATH
+````
+
 ##Configuring USB Access
 
 Create the file /etc/udev/rules.d/51-android.rules (sudo needed) and edit it to contain the following:
