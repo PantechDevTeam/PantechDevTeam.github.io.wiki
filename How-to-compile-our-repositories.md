@@ -19,6 +19,12 @@ Make sure you are in your working directory before going ahead.
 * Faster connections may use more threads to sync, and less if errors occur.
 * A good way to measure threads for your CPU is Cores+1 for AMD and cores+hyperthreading cores+1 for Intel.
 
+**Note:**
+If you are building cm-11.0, without the last pending changes to the driver BCMDHD, must be included in the file PDT_CM_presto.xml the revision "cm-11.0_bcm4329" in the projects:
+
+* android_external_wpa_supplicant_8
+* android_hardware_broadcom_wlan
+
 
 ##SlimRoms variants:
 
