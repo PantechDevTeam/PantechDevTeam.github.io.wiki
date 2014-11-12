@@ -1,6 +1,6 @@
 ##ROMs
 ###CM
-November 4th build.
+Latest build.
 [DOWNLOAD](http://marduk191.blogspot.com/2014/11/cm11-for-pantech-burst.html)
 
 
@@ -10,7 +10,7 @@ September 2nd build.
 
 
 ###DirtyUnicorns
-October 2nd build.
+Latest build.
 [DOWNLOAD](http://marduk191.blogspot.com/2014/11/du-44-for-pantech-burst.html)
 
 
@@ -18,6 +18,6 @@ October 2nd build.
 ###CWM:
 Non-touch: [CWM recovery 6.0.5.0](https://www.androidfilehost.com/?fid=23622183712463290)
 ###TWRP:
-Touch: [TWRP 2.8.0.0 R1](https://www.androidfilehost.com/?fid=95747613655041188)
+Touch: [TWRP 2.8.0.0 R1](http://marduk191.blogspot.com/2013/05/pantech-burstp9070preso-twrp-recovery.html)
 ###Phillz:
-Touch: [Phillz 6.57.5](https://www.androidfilehost.com/?fid=23622183712465831)
+Touch: [Phillz 6.57.5](http://marduk191.blogspot.com/2014/09/phillz-recovery-6575-r1-for-pantech.html)
