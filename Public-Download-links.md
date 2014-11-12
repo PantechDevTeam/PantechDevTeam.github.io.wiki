@@ -1,7 +1,7 @@
 ##ROMs
 ###CM
 November 4th build.
-[DOWNLOAD](https://www.androidfilehost.com/?fid=95784891001606522)
+[DOWNLOAD](http://marduk191.blogspot.com/2014/11/cm11-for-pantech-burst.html)
 
 
 ###LiquidSmooth
@@ -11,7 +11,7 @@ September 2nd build.
 
 ###DirtyUnicorns
 October 2nd build.
-[DOWNLOAD](https://www.androidfilehost.com/?fid=95747613655041145)
+[DOWNLOAD](http://marduk191.blogspot.com/2014/11/du-44-for-pantech-burst.html)
 
 
 ##Recoveries:
