@@ -1,12 +1,17 @@
-##CM
+##ROMs
+###CM
+November 4th build.
+[DOWNLOAD](https://www.androidfilehost.com/?fid=95784891001606522)
 
 
+###LiquidSmooth
+September 2nd build.
+[DOWNLOAD](https://www.mediafire.com/?41w4e4e7wec8c64)
 
-##LiquidSmooth
 
-
-
-##DirtyUnicorns
+###DirtyUnicorns
+October 2nd build.
+[DOWNLOAD](https://www.androidfilehost.com/?fid=95747613655041145)
 
 
 ##Recoveries:
