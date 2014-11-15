@@ -5,9 +5,8 @@ Latest build.
 
 
 ###LiquidSmooth
-September 2nd build.
-(Builder has removed the link)
-
+Nov 5th build﻿.
+[DOWNLOAD](http://www.mediafire.com/download/w2xke055gc698c1/LS-KK-MileStone-3.2-presto.zip)
 
 ###DirtyUnicorns
 Latest build.
