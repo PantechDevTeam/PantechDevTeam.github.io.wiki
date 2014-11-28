@@ -17,7 +17,7 @@ Latest build.
 ###CWM:
 Non-touch: [CWM recovery 6.0.5.0](https://www.androidfilehost.com/?fid=23622183712463290)
 ###TWRP:
-Touch: [TWRP 2.8.0.0 R1](http://marduk191.blogspot.com/2013/05/pantech-burstp9070preso-twrp-recovery.html)
+Touch: [TWRP 2.8.1.0 R2](http://marduk191.blogspot.com/2013/05/pantech-burstp9070preso-twrp-recovery.html)
 
 ![TWRP](https://raw.githubusercontent.com/PantechDevTeam/PantechDevTeam.github.io/master/img/TWRP.png)
 ###Phillz:
