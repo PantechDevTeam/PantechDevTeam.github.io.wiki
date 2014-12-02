@@ -1,15 +1,15 @@
 ##ROMs
 ###CM
 Latest build.
-[DOWNLOAD](https://drive.google.com/file/d/0B0iaY8eXQ_IBUkstQ1UwZlExVlE/view?usp=sharing)
+[DOWNLOAD](https://www.androidfilehost.com/?fid=95832962473396251)
 
-[Built by: MIFL](https://plus.google.com/u/0/114962793652630124457)
+Built by: [MIFL](https://plus.google.com/u/0/114962793652630124457)
 
 ###LiquidSmooth
 Nov 5th build﻿.
 [DOWNLOAD](http://www.mediafire.com/download/w2xke055gc698c1/LS-KK-MileStone-3.2-presto.zip)
 
-[Built by: Shaheer K.V.](https://plus.google.com/u/0/104350960250611933075)
+Built by: [Shaheer K.V.](https://plus.google.com/u/0/104350960250611933075)
 
 ###DirtyUnicorns
 Latest build.
