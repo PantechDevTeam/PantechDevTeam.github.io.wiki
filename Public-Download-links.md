@@ -1,12 +1,13 @@
 ##ROMs
 ###CM
 Latest build.
-[DOWNLOAD](http://marduk191.blogspot.com/2014/11/cm11-for-pantech-burst.html)
-
+[DOWNLOAD](https://drive.google.com/file/d/0B0iaY8eXQ_IBUkstQ1UwZlExVlE/view?usp=sharing)
+[Built by: MIFL](https://plus.google.com/u/0/114962793652630124457)
 
 ###LiquidSmooth
 Nov 5th build﻿.
 [DOWNLOAD](http://www.mediafire.com/download/w2xke055gc698c1/LS-KK-MileStone-3.2-presto.zip)
+[Built by: Shaheer K.V.](https://plus.google.com/u/0/104350960250611933075)
 
 ###DirtyUnicorns
 Latest build.
