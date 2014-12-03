@@ -1,7 +1,7 @@
 ##ROMs
-###CM
+###CyanogenMod
 Latest build.
-[DOWNLOAD](https://www.androidfilehost.com/?fid=95832962473396251)
+[DOWNLOAD](https://www.androidfilehost.com/?fid=95832962473396791)
 
 Built by: [MIFL](https://plus.google.com/u/0/114962793652630124457)
 
