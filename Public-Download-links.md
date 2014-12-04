@@ -36,7 +36,7 @@ Touch: [Phillz 6.57.5](http://marduk191.blogspot.com/2014/09/phillz-recovery-657
 
 ###Paranoid Android 4.1
 [July 29th, 2013 FINAL](https://www.androidfilehost.com/?fid=23622183712472708)
-MUST FLASH Preferences [HERE](https://www.androidfilehost.com/?fid=236221837124726800
+MUST FLASH Preferences [HERE](https://www.androidfilehost.com/?fid=236221837124726800)
 
 ###Slimbean 4.1
 [Slimbean 3.1.0 FINAL](http://marduk191.blogspot.com/2013/05/pantech-burstp9070presto-slimbean-rom_22.html)
