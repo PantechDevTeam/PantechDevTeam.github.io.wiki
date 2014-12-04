@@ -46,7 +46,9 @@ MUST FLASH Preferences [HERE](https://www.androidfilehost.com/?fid=2362218371247
 
 ###Slimbean 4.1
 [Slimbean 3.1.0 FINAL](http://marduk191.blogspot.com/2013/05/pantech-burstp9070presto-slimbean-rom_22.html)
+
 [Special Gapps](http://www.slimroms.net/index.php/downloads/dlsearch/viewcategory/461-addonsfullpackages-412)
+
 [Dark special Gapps](http://www.slimroms.net/index.php/downloads/dlsearch/viewcategory/452-inverted-addons-full-packages)
 
 ##Legacy Recoveries:
