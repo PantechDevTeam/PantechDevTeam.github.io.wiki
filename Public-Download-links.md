@@ -1,4 +1,7 @@
-##ROMs
+## Gapps for 4.4
+[pa_gapps-modular-pico-4.4.4-20141121-signed.zip](https://www.androidfilehost.com/?fid=95784891001614160)
+
+##4.4 ROMs
 ###CyanogenMod 11
 Latest build.
 [DOWNLOAD](https://www.androidfilehost.com/?fid=95832962473396791)
@@ -27,6 +30,9 @@ Touch: [TWRP 2.8.1.0 R3](http://marduk191.blogspot.com/2013/05/pantech-burstp907
 Touch: [Phillz 6.57.5](http://marduk191.blogspot.com/2014/09/phillz-recovery-6575-r1-for-pantech.html)
 
 #OLD AND UNSUPPORTED:
+##Gapps
+Gapps for all 4.1.2 builds are available [here](https://www.androidfilehost.com/?fid=22979706399755082)
+
 ##ROMS
 ###AOKP 4.1
 [July 29, 2013 FINAL](https://www.androidfilehost.com/?fid=23622183712472707)
@@ -40,6 +46,8 @@ MUST FLASH Preferences [HERE](https://www.androidfilehost.com/?fid=2362218371247
 
 ###Slimbean 4.1
 [Slimbean 3.1.0 FINAL](http://marduk191.blogspot.com/2013/05/pantech-burstp9070presto-slimbean-rom_22.html)
+[Special Gapps](http://www.slimroms.net/index.php/downloads/dlsearch/viewcategory/461-addonsfullpackages-412)
+[Dark special Gapps](http://www.slimroms.net/index.php/downloads/dlsearch/viewcategory/452-inverted-addons-full-packages)
 
 ##Legacy Recoveries:
 Every Recovery available from Gingerbread to Jellybean
