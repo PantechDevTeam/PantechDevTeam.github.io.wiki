@@ -52,5 +52,5 @@ MUST FLASH Preferences [HERE](https://www.androidfilehost.com/?fid=2362218371247
 [Dark special Gapps](http://www.slimroms.net/index.php/downloads/dlsearch/viewcategory/452-inverted-addons-full-packages)
 
 ##Legacy Recoveries:
-Every Recovery available from Gingerbread to Jellybean
+Every Recovery available from Gingerbread to Kitkat
 Go [HERE](http://marduk191.blogspot.com/2013/02/pantech-burstp9070presto-all-safe.html)
