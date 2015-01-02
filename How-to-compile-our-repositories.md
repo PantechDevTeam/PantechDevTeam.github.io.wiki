@@ -12,8 +12,8 @@ Make sure you are in your working directory before going ahead.
 3. repo sync -j4
 4. ./vendor/cm/get-prebuilts
 5. . build/envsetup.sh
-6. lunch full_presto-userdebug
-7. make bacon -j9
+6. make installclean
+7. time brunch presto
 
 **Note: Adding j# to the command specifies how many threads to use.**
 * Faster connections may use more threads to sync, and less if errors occur.
