@@ -1,5 +1,5 @@
 ## Gapps for 4.4
-[pa_gapps-modular-pico-4.4.4-20141121-signed.zip](https://www.androidfilehost.com/?fid=95784891001614160)
+[pa_gapps-modular-pico-4.4.4-20141214-signed.zip](https://www.androidfilehost.com/?fid=95855108297851247)
 
 ##4.4 ROMs
 ###CyanogenMod 11
