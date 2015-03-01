@@ -14,10 +14,6 @@ Nov 5th build﻿.
 
 Built by: [Shaheer K.V.](https://plus.google.com/u/0/104350960250611933075)
 
-###DirtyUnicorns 4.4
-Latest build.
-[DOWNLOAD](http://marduk191.blogspot.com/2014/11/du-44-for-pantech-burst.html)
-
 
 ##Recoveries for 4.4:
 ###CWM:
